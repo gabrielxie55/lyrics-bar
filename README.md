@@ -127,7 +127,9 @@ Mac 和 Windows 上的悬浮歌词，放谁的歌，歌词就长谁的样子
 ./build.sh
 ```
 
-软件会出现在 `build/` 里
+软件会出现在 `build/` 里。
+
+如果想在 HomePod 自己播放、Mac 只当遥控器时也显示同步歌词，可以[编译带 HomePod 支持的版本](homepod/README.md)。从 Mac 通过 AirPlay 投放时，普通版就能用。
 
 Windows 版也在 Mac 上打包：到 [Electron 的发布页](https://github.com/electron/electron/releases/tag/v45.8.2) 下载 `electron-v45.8.2-win32-x64.zip`，核对校验码后解压，再运行：
 
